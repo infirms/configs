@@ -1,0 +1,18 @@
+sudo tee /etc/systemd/system/nzxt-fans.service > /dev/null <<'EOF'
+[Unit]
+Description=NZXT Fan Speed Control
+After=systemd-udev-trigger.service
+
+[Service]
+Type=oneshot
+ExecStart=/usr/bin/liquidctl --match "Smart Device V2" initialize
+ExecStart=/usr/bin/liquidctl --match "Smart Device V2" set sync speed 30
+RemainAfterExit=yes
+
+[Install]
+WantedBy=multi-user.target
+EOF
+
+sudo systemctl daemon-reload
+sudo systemctl enable nzxt-fans.service
+sudo systemctl restart nzxt-fans.service
