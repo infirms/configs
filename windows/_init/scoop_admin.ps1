@@ -23,8 +23,6 @@ scoop install extras/winmerge
 scoop install main/llvm
 
 scoop install extras/telegram
-scoop install extras/teamspeak3
-
 scoop install main/oh-my-pi
 
 scoop install infirms_scoop-bucket/eshot
