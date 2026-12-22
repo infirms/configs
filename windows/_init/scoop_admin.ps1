@@ -22,7 +22,6 @@ scoop install extras/winscp
 scoop install extras/winmerge
 scoop install main/llvm
 
-scoop install extras/telegram
 scoop install main/oh-my-pi
 
 scoop install infirms_scoop-bucket/eshot
