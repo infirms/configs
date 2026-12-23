@@ -16,6 +16,7 @@ scoop install main/clangd
 scoop install extras/notesnook
 scoop install extras/obs-studio
 scoop install extras/winscp
+scoop install extras/filezilla
 scoop install extras/winmerge
 scoop install main/llvm
 
