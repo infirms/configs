@@ -11,7 +11,6 @@ scoop install main/winget
 scoop install main/cmake
 scoop install main/ninja
 scoop install main/python
-scoop install main/clangd
 
 scoop install extras/bitwarden
 scoop install extras/notesnook
